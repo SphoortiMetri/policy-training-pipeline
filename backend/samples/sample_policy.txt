@@ -1,0 +1,38 @@
+ACME CORP INFORMATION SECURITY POLICY
+Version 2.1 — Effective January 2025
+
+§1.1 Purpose
+This policy defines mandatory security practices for all employees and contractors.
+
+§2.1 Password Requirements
+Employees must use passwords of at least 14 characters on all corporate systems.
+Do not reuse passwords across work and personal accounts.
+Multi-factor authentication must be enabled on all accounts that support it.
+
+§2.2 Workstation Security
+Employees must lock workstations when unattended.
+Screens must auto-lock after no more than 5 minutes of inactivity.
+Full-disk encryption must remain enabled on all company-issued laptops.
+
+§3.1 Data Handling
+Encrypt PII before emailing externally.
+Do not store customer PII on personal devices or unapproved cloud services.
+Report suspected data breaches to security@acme.com within one hour of discovery.
+
+§3.2 Remote Access
+Use only the corporate VPN when accessing internal systems from outside the office.
+Do not disable endpoint protection software on company devices.
+
+§4.1 Physical Security
+Wear visible badge in all office areas at all times.
+Do not tailgate through secured doors; each person must badge in individually.
+Escort visitors at all times and ensure they wear visitor badges.
+
+§4.2 Incident Reporting
+Report lost or stolen devices to IT Security immediately, including after hours.
+Preserve evidence: do not wipe a potentially compromised device before IT instructs you.
+
+§5.1 Acceptable Use
+Do not install unapproved software on company systems.
+Peer-to-peer file sharing applications are prohibited on corporate networks.
+Use only approved collaboration tools for sharing confidential documents.
